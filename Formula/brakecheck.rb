@@ -1,26 +1,26 @@
 class Brakecheck < Formula
   desc "Fast polyglot diff-only mutation tester and test-integrity gate"
   homepage "https://github.com/btsouth/brakecheck"
-  version "0.2.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.0/brakecheck-aarch64-apple-darwin.tar.gz"
-      sha256 "ea282b7b38bfa34e0e00f74f544450050c83a6083504c08578fda648c90af1ea"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.1/brakecheck-aarch64-apple-darwin.tar.gz"
+      sha256 "4efda50a2a83ae055aa0de2056347f575d52a05c006ee2359145618f335ddced"
     else
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.0/brakecheck-x86_64-apple-darwin.tar.gz"
-      sha256 "13c96ae1d4bf0e633830faafbe46960b6961cee9dde67e90e45a8427df804052"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.1/brakecheck-x86_64-apple-darwin.tar.gz"
+      sha256 "1e6bad5a0e8e51275fbdf5000d36b3943d970d4fcc16fb5176b061b9f0842e38"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.0/brakecheck-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "594c2cbbf00b391c33d61789cdb565cc34263b5ad9fc4803b6ecdb95c7727dc6"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.1/brakecheck-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0e5f291bf8683dbec62a888fdb03f73fcc56eee28707c9832d8e514592b41f0c"
     else
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.0/brakecheck-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "787fbb164131152cef8c444bc00a10b90956872623ce569b972490984c66cb5d"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.2.1/brakecheck-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7e091618dca83be868611c73ccc3b581a9ecadd9d6a289e6e47cdff2908c9ec0"
     end
   end
 
@@ -29,6 +29,6 @@ class Brakecheck < Formula
   end
 
   test do
-    assert_match "brakecheck 0.2.0", shell_output("#{bin}/brakecheck --version")
+    assert_match "brakecheck 0.2.1", shell_output("#{bin}/brakecheck --version")
   end
 end
