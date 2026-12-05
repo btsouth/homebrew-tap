@@ -1,26 +1,26 @@
 class Brakecheck < Formula
   desc "Fast polyglot diff mutation tester and whole-repo test-integrity auditor"
   homepage "https://github.com/btsouth/brakecheck"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.1/brakecheck-aarch64-apple-darwin.tar.gz"
-      sha256 "0be34e013b8097e73e6a2840dc61e7b6cd8c198ed7de7fcfabc59bff8c46801e"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.2/brakecheck-aarch64-apple-darwin.tar.gz"
+      sha256 "dcf97631d2612a90960edada1cae2e89362de6e8f264bcad6dbdeee35c0b68e8"
     else
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.1/brakecheck-x86_64-apple-darwin.tar.gz"
-      sha256 "a84664c771d8cf58f59bd445799b8bf5c3e8b6f1774a7949bce14fc05221de68"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.2/brakecheck-x86_64-apple-darwin.tar.gz"
+      sha256 "769b8f1471645af43e24e502e250f7f44c095067338a3e2fda4e285929364496"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.1/brakecheck-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "15771072e79fada06dd6f42f1098284725bd6bee746cbb14089653fffda0b00b"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.2/brakecheck-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "5369d9b71591e3209fe15eb4603d38374df3adcb816cec12baee812e6a2a76a4"
     else
-      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.1/brakecheck-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "9a8701f8a241e2771dda839cbad66621f47a37c303af6896e5edabe763849fad"
+      url "https://github.com/btsouth/brakecheck/releases/download/v0.9.2/brakecheck-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e938334c5981ee804ded631972eca68e117b52451ac022da8ead9fd8ed1aa0bd"
     end
   end
 
